@@ -1,0 +1,19 @@
+﻿表名,字段名,数据类型,非空数量,唯一值数量,示例值
+cleaned_movies,类型,object,610,20,犯罪
+cleaned_movies,主演,object,610,608,蒂姆·罗宾斯|摩根·弗里曼|鲍勃·冈顿|威廉姆·赛德勒|克兰西·布朗
+cleaned_movies,地区,object,610,20,美国
+cleaned_movies,导演,object,610,401,弗兰克·德拉邦特
+cleaned_movies,特色,object,610,9,感人
+cleaned_movies,评分,float64,610,44,9.6
+cleaned_movies,电影名,object,610,610,肖申克的救赎
+cleaned_movies,ID,int64,610,610,1292052
+cleaned_movies,MOVIEID,int64,610,610,1292052
+cleaned_movies,comment_count,int64,610,177,276
+cleaned_comments,ID,int64,79708,79708,241221
+cleaned_comments,TIME,object,79708,78686,2011-09-12 10:43:11
+cleaned_comments,MOVIEID,int64,79708,610,3626372
+cleaned_comments,RATING,object,79708,5,2
+cleaned_comments,CONTENT,object,79708,76918,"和其他很多西部片相比,这部真的是毫无任何亮点."
+cleaned_comments,CREATOR,object,79708,34926,Koben
+cleaned_comments,ADD_TIME,object,79708,14402,2018-01-28 13:46:14
+cleaned_comments,cleaned_text,object,79708,76759,和其他很多西部片相比这部真的是毫无任何亮点.
